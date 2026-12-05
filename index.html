@@ -1,0 +1,509 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JZM Coffee Station</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="main-header">
+
+    <div class="logo-container">
+        <a href="index.html" title="Return to Homepage">
+            <img src="assets/logo.png"
+            alt="JZM Coffee Station Logo"
+            class="logo-img">
+        </a>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#offerings">Offerings</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="theme-toggle" class="theme-toggle">
+        <i class="fa-solid fa-moon"></i>
+        <span>Dark Mode</span>
+    </button>
+
+    </header>
+
+<section id="home">
+    <div class="hero-content">
+        <h2>Your Perfect Coffee Break Starts Here.</h2>
+        <p>Enjoy delicious coffee, refreshing drinks, and sweet treats in a cozy space made for good moments.</p>
+        <a href="#offerings" class="menu-button">Explore Our Menu</a>
+    </div>
+</section>
+
+<section id="about">
+
+    <div class="about-hero">
+
+        <div class="about-hero-text">
+            <p class="eyebrow">GET TO KNOW US</p>
+
+            <h2>More Than Just a Cup of Coffee.</h2>
+
+            <p class="about-description">
+                Discover the place behind your everyday coffee stop.
+            </p>
+
+            <div class="about-quote">
+                <span class="quote-mark">“</span>
+                <blockquote>
+                    A little pause, a good cup of coffee,
+                    and moments worth enjoying.
+                </blockquote>
+                <p class="quote-author">— Christian Justaga</p>
+            </div>
+        </div>
+
+        <div class="about-hero-image">
+            <img src="assets/cafe interior.jpg"
+                 alt="Inside JZM Coffee Station">
+        </div>
+
+    </div>
+
+    <div class="about-story">
+        <div class="story-text">
+            <p class="eyebrow">OUR STORY</p>
+            <h3>A Coffee Stop in Aglayan</h3>
+            <p>
+                Every coffee shop has its own identity.
+                JZM Coffee Station is part of the local
+                community in Aglayan, providing a place
+                where people can take a break and enjoy
+                their everyday coffee moments.
+            </p>
+            <p>
+                Whether you're passing by, meeting friends,
+                or taking a break from your daily routine,
+                JZM Coffee Station welcomes you.
+            </p>
+        </div>
+        <div class="story-image">
+            <img src="assets/matcha.jpg"
+                 alt="Matcha at JZM Coffee Station">
+        </div>
+    </div>
+
+    <div class="about-highlights scroll-reveal">
+        <h3>Why Stop By?</h3>
+        <div class="highlights-container">
+            <div class="highlight-card">
+                <h4>
+                     <i class="fa-solid fa-mug-hot"></i>
+                      Coffee Moments
+                </h4>
+                <p>
+                    Take a break and enjoy your everyday
+                    coffee moments.
+                </p>
+            </div>
+
+            <div class="highlight-card location-card" onclick="openMap()">
+                <h4>
+                    <i class="fa-solid fa-location-dot"></i>
+                     Convenient Location
+                </h4>
+                 <p>
+                    Find us along Aglayan, right in front of
+                    Malaybalay City National Science High School.
+                </p>
+                <span class="view-map">
+                    Click to view map <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </span>
+            </div>
+
+            <div class="highlight-card">
+                <h4>
+                    <i class="fa-solid fa-clock"></i>
+                    Daily Coffee Stops
+                </h4>
+                <p>
+                    Drop by starting at 10:00 AM and
+                    enjoy a relaxing coffee break throughout the day.
+            </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="offerings" class="scroll-reveal">
+
+    <h2>What We Offer</h2>
+    <p>Discover the flavors you can enjoy at JZM Coffee Station.</p>
+
+    <div class="offerings-container">
+
+        <div class="offering-card" onclick="openMenu('coffee')">
+            <h3>
+                <i class="fa-solid fa-mug-hot"></i>
+                Coffee
+            </h3>
+            <p>Enjoy a selection of great coffee.</p>
+        </div>
+
+        <div class="offering-card" onclick="openMenu('matcha')">
+            <h3>
+                <i class="fa-solid fa-leaf"></i>
+                Matcha
+            </h3>
+            <p>Explore our selection of smooth and refreshing matcha drinks.</p>
+        </div>
+
+        <div class="offering-card" onclick="openMenu('fruity')">
+            <h3>
+                <i class="fa-solid fa-glass-water"></i>
+                Fruity Drinks
+            </h3>
+            <p>Explore a variety of fruity selections.</p>
+        </div>
+
+        <div class="offering-card" onclick="openMenu('meals')">
+            <h3>
+                <i class="fa-solid fa-utensils"></i>
+                Meals
+            </h3>
+            <p>Enjoy satisfying meals perfect for any time of the day.</p>
+        </div>
+
+        <div class="offering-card" onclick="openMenu('snacks')">
+            <h3>
+                <i class="fa-solid fa-burger"></i>
+                Snacks
+            </h3>
+            <p>Enjoy something delicious with your drink.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="gallery">
+    
+    <h2>Our Gallery</h2>
+    <p>Take a glimpse of the JZM Coffee Station experience.</p>
+
+    <div class="gallery-container">
+        <img src="assets/gallery1.jpg" alt="Coffee shop atmosphere"
+             onclick="openGallery(this, 'A Little Sweetness', 'A sweet treat to make your day even better.')">
+        <img src="assets/gallery2.jpg" alt="Refreshing drinks"
+             onclick="openGallery(this, 'Refreshing Choices', 'A refreshing drink makes every break a little better.')">
+        <img src="assets/gallery3.jpg" alt="Coffee selection"
+             onclick="openGallery(this, 'Made for Coffee Moments', 'Enjoy a cup of coffee and make time for the little things.')">
+        <img src="assets/gallery4.jpg" alt="Food selection"
+             onclick="openGallery(this, 'Something to Enjoy', 'Good food and good drinks make a perfect combination.')">
+        <img src="assets/gallery5.jpg" alt="Cafe desserts"
+             onclick="openGallery(this, 'A Cozy Coffee Stop', 'A welcoming space to enjoy your favorite coffee and take a little break.')">
+        <img src="assets/gallery6.jpg" alt="Coffee shop details"
+             onclick="openGallery(this, 'The JZM Experience', 'A place for simple moments, good company, and everyday coffee breaks.')">
+</div>
+
+</section>
+
+
+<section id="contact">
+
+    <div class="contact-heading">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Connect With Us</h2>
+        <p>Have questions or want to know more? Find us on our social media pages.</p>
+    </div>
+
+    <div class="social-container">
+
+        <a href="https://web.facebook.com/profile.php?id=100095308942073&sk=directory_intro"
+           target="_blank"
+           class="social-card">
+            <i class="fa-brands fa-facebook-f"></i>
+            <h3>Facebook</h3>
+            <p>Follow our page for updates and announcements.</p>
+        </a>
+
+        <a href="https://www.instagram.com/jzm.coffeestation/"
+           target="_blank"
+           class="social-card">
+            <i class="fa-brands fa-instagram"></i>
+            <h3>Instagram</h3>
+            <p>Explore our drinks, food, and coffee moments.</p>
+        </a>
+
+        <a href="https://www.tiktok.com/@jzm.coffeestation?lang=en"
+           target="_blank"
+           class="social-card">
+            <i class="fa-brands fa-tiktok"></i>
+            <h3>TikTok</h3>
+            <p>Check out our videos and latest content.</p>
+        </a>
+
+    </div>
+
+    <div class="contact-details">
+        <div>
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Visit Us</h3>
+            <p>P-3A, JC Petrol, Aglayan, Malaybalay City, Bukidnon</p>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-clock"></i>
+            <h3>Opening Hours</h3>
+            <p>Daily: 10:00 AM – 8:00 PM</p>
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    <p>&copy; 2026 JZM Coffee Station. All rights reserved.</p>
+</footer>
+<a href="#home" class="back-to-top">↑</a>
+
+<script>
+    function openMap() {
+    document.getElementById("map-popup").style.display = "flex";
+    }
+
+    function closeMap() {
+    document.getElementById("map-popup").style.display = "none";
+    }
+
+    window.addEventListener("click", function(event) {
+    const popup = document.getElementById("map-popup");
+
+    if (event.target === popup) {
+        closeMap();
+    }
+    });
+
+    window.addEventListener("scroll", function () {
+        const header = document.querySelector(".main-header");
+
+        if (window.scrollY > 50) {
+            header.classList.add("scrolled");
+        } else {
+            header.classList.remove("scrolled");
+        }
+});
+
+    function openMenu(menu) {
+
+    const menuTitle = document.getElementById("menu-title");
+    const menuGallery = document.getElementById("menu-gallery");
+
+    const menus = {
+    coffee: {
+        title: "Coffee Menu",
+        images: ["assets/coffee-menu.jpg"]
+    },
+    matcha: {
+        title: "Matcha Menu",
+        images: ["assets/matcha-menu.jpg"]
+    },
+    fruity: {
+        title: "Fruity Drinks Menu",
+        images: [
+            "assets/fruity1.jpg",
+            "assets/fruity2.jpg",
+            "assets/fruity3.jpg"
+        ]
+    },
+    meals: {
+        title: "Meals Menu",
+        images: [
+            "assets/meals1.jpg",
+            "assets/meals2.jpg",
+            "assets/meals3.jpg",
+            "assets/meals4.jpg"
+        ]
+    },
+    snacks: {
+        title: "Snacks Menu",
+        images: [
+            "assets/snacks1.jpg",
+            "assets/snacks2.jpg"
+        ]
+    }
+    };
+
+    const selectedMenu = menus[menu];
+
+    menuTitle.textContent = selectedMenu.title;
+    menuGallery.innerHTML = "";
+
+    selectedMenu.images.forEach(function(image) {
+
+        const img = document.createElement("img");
+
+        img.src = image;
+        img.alt = selectedMenu.title;
+
+        menuGallery.appendChild(img);
+
+    });
+
+    document.getElementById("menu-popup").style.display = "flex";
+    }
+
+    function closeMenu() {
+    document.getElementById("menu-popup").style.display = "none";
+    }
+
+
+    const themeToggle = document.getElementById("theme-toggle");
+    const themeIcon = themeToggle.querySelector("i");
+    const themeText = themeToggle.querySelector("span");
+
+    let currentTheme = localStorage.getItem("jzm-theme") || "light";
+
+    function applyTheme(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+
+        if (theme === "dark") {
+            themeIcon.className = "fa-solid fa-sun";
+            themeText.textContent = "Light Mode";
+        } else {
+            themeIcon.className = "fa-solid fa-moon";
+            themeText.textContent = "Dark Mode";
+        }
+    }
+
+    applyTheme(currentTheme);
+
+    themeToggle.addEventListener("click", function() {
+        currentTheme = currentTheme === "light" ? "dark" : "light";
+
+        localStorage.setItem("jzm-theme", currentTheme);
+        applyTheme(currentTheme);
+    });
+
+    const revealElements = document.querySelectorAll(".scroll-reveal");
+
+    const revealObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            revealObserver.unobserve(entry.target);
+        }
+    });
+    }, {
+        threshold: 0.15
+    });
+
+    revealElements.forEach(function(element) {
+        revealObserver.observe(element);
+    });
+
+    function openGallery(image, title, description) {
+        const popup = document.getElementById("gallery-popup");
+
+        document.getElementById("gallery-full-image").src = image.src;
+        document.getElementById("gallery-full-image").alt = image.alt;
+        document.getElementById("gallery-title").textContent = title;
+        document.getElementById("gallery-description").textContent = description;
+
+        popup.style.display = "flex";
+        document.body.style.overflow = "hidden";
+    }
+
+    function closeGallery() {
+        document.getElementById("gallery-popup").style.display = "none";
+        document.body.style.overflow = "";
+    }
+
+    function closeGalleryOutside(event) {
+        if (event.target.id === "gallery-popup") {
+            closeGallery();
+        }
+    }
+
+    document.addEventListener("keydown", function(event) {
+        if (event.key === "Escape") {
+           closeGallery();
+        }
+    });
+
+</script>
+
+<div id="map-popup" class="map-popup">
+
+    <div class="map-content">
+
+        <button class="close-map" onclick="closeMap()">
+            &times;
+        </button>
+
+        <h3>
+            <i class="fa-solid fa-location-dot"></i>
+            Find Us Here
+        </h3>
+
+        <p>JZM Coffee Station - Aglayan, Malaybalay City</p>
+
+        <iframe
+            src="https://www.google.com/maps?q=JZM+Coffee+Station+Aglayan+Malaybalay+City&output=embed"
+            width="100%"
+            height="350"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=JZM+Coffee+Station+Aglayan+Malaybalay+City"
+           target="_blank"
+           class="directions-button">
+            <i class="fa-solid fa-diamond-turn-right"></i>
+            Get Directions
+        </a>
+
+    </div>
+
+</div>
+
+<div id="menu-popup" class="map-popup">
+
+    <div class="map-content">
+
+        <button class="close-map" onclick="closeMenu()">
+            &times;
+        </button>
+
+        <h3 id="menu-title">Menu</h3>
+
+        <div id="menu-gallery" class="menu-gallery"></div>
+
+    </div>
+
+</div>
+
+<div id="gallery-popup" class="gallery-popup" onclick="closeGalleryOutside(event)">
+    <div class="gallery-popup-content">
+
+        <button class="gallery-close" onclick="closeGallery()">×</button>
+
+        <div class="gallery-popup-image">
+            <img id="gallery-full-image" src="" alt="">
+        </div>
+
+        <div class="gallery-popup-text">
+            <h3 id="gallery-title"></h3>
+            <p id="gallery-description"></p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+
+</html>
